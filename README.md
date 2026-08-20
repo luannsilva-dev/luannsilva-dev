@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hello, it's Luan here 👋
 
-<!--
-**luannsilva-dev/luannsilva-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Software Developer based in Portugal, focused on building practical web applications and improving my software development skills.
 
-Here are some ideas to get you started:
+## 💻 Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- PHP
+- Java
+- JavaScript
+- MySQL
+- Spring Boot
+- jQuery
+- AJAX
+- HTML & CSS
+- Git & GitHub
+
+## 🚀 Featured Projects
+
+### Certificate Distribution System
+
+Web application developed during my programming internship to help manage and track certificate deliveries.
+
+- Excel/XLSM file import
+- Automatic trainee data processing
+- MySQL database storage
+- Search and filtering
+- Duplicate prevention
+- Certificate delivery history
+
+**Tech:** PHP, JavaScript, jQuery, AJAX, MySQL, SheetJS
+
+### Equipment Management System
+
+CRUD web application for managing equipment records.
+
+- Create equipment
+- View registered equipment
+- Update equipment information
+- Delete equipment records
+- MySQL persistence
+
+**Tech:** Java, Spring Boot, Spring Data JPA, Maven, MySQL
+
+## 📚 Currently Learning
+
+- Backend Development
+- PHP
+- Java / Spring Boot
+- Database Design
+- REST APIs
+
+## 📫 Connect with me
+
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/luan-silva-dos-santos-08b017398/)
