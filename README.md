@@ -4,8 +4,8 @@ Junior Software Developer based in Portugal, focused on building practical web a
 
 ## 💻 Technologies
 
-- PHP
 - Java
+- PHP
 - JavaScript
 - MySQL
 - Spring Boot
